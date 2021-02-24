@@ -9,7 +9,7 @@ Kavet e vo ganeoc'h amañ follenn-stur DVB. (Posupl eo e vefe ouzhpennet arc'hwe
 1. Yezhoù ouzhpenn.
 1. Kaout roll an araogennoù implijet gant pep verb (gant skouerioù). Ha diskouez implijoù ispisial araogennoù 'zo da skouer: kas anezhi = c'hoari las.
 
-## II. V1 al lec'hienn DVB
+## V1 al lec'hienn DVB
 1. Barrenn Toupinoù & RHGR (RGPD)
 1. Lodenn verboù goulennet ar muiañ war ar bajenn degemer.
 1. Lakaat ur c'haptcha evit ar furmskrid postel.
@@ -26,7 +26,7 @@ Kavet e vo ganeoc'h amañ follenn-stur DVB. (Posupl eo e vefe ouzhpennet arc'hwe
 1. Ouzhpennañ meur a bennrann d'ur verb.
 1. Kaout ul lodenn Menegoù lezennel.
 
-## III. V2 al lec'hienn DVB
+## V2 al lec'hienn DVB
 1. Stumm gouzañv.
 1. Stumm goulennata.
 1. Stummoù benel/gourel da zisplegañ ar verboù. Sk: kanont (int-)hi
@@ -39,12 +39,12 @@ Kavet e vo ganeoc'h amañ follenn-stur DVB. (Posupl eo e vefe ouzhpennet arc'hwe
 
 ***
 
-## IV. V3 al lec'hienn DVB
+## V3 al lec'hienn DVB
 1. Lodenn verboù nevez ouzhpennet war al lec'hienn.
 
 ***
 
-## V. V4 al lec'hienn DVB
+## V4 al lec'hienn DVB
 1. Enepsterioù ar verboù.
 1. Heñvelsterioù ar verboù.
 1. Damm-heñvelsterioù ar verboù.
