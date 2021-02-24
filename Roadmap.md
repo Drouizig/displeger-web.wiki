@@ -12,7 +12,7 @@ Kavet e vo ganeoc'h amañ follenn-stur DVB. (Posupl eo e vefe ouzhpennet arc'hwe
 ***
 
 ## I. V0 al lec'hienn DVB
-I.1. Lodenn verañ:
+### I.1. Lodenn verañ:
 
 I.1.1. Kaout ul lodenn verañ sklaer evit gellout merañ ar roadennoù enlinenn. 
 
@@ -46,7 +46,7 @@ I.1.7. Kaout yezhoù pennañ ar raktres da gentañ er roll yezhoù da dreiñ enn
 I.1.8. Kaout rummadoù evit an tikedennoù, diskouez an titour-se gant ul liv disheñvel el lodenn implijer.
 
 
-I.2. Lodenn implijer:
+### I.2. Lodenn implijer:
 
 I.2.1. Troidigezh klok eus an etrefas e brezhoneg, galleg, saozneg. Kemennoù, testennoù hag all.
 
@@ -89,7 +89,7 @@ I.2.19. Tresañ logo DVB.
 ***
 
 ## II. V1 al lec'hienn DVB
-II.1. Lodenn implijer:
+### II.1. Lodenn implijer:
 
 II.1.1. Barrenn Toupinoù & RHGR (RGPD)
 
@@ -122,7 +122,7 @@ II.1.14. Ouzhpennañ meur a bennrann d'ur verb.
 II.1.14. Kaout ul lodenn Menegoù lezennel.
 
 ## III. V2 al lec'hienn DVB
-III.1. Lodenn verañ:
+### III.1. Lodenn verañ:
 
 III.1.1. Kaout kontoù evit an dud a labour el lodenn verañ.
 
@@ -149,7 +149,7 @@ III.2.9. Bot evit twittañ nevezentioù DVB.
 ***
 
 ## IV. V3 al lec'hienn DVB
-IV.1. Lodenn verañ:
+### IV.1. Lodenn verañ:
 
 IV.1.1. Liammañ gant ur sistem API Hunspell ha DVB
 
@@ -161,7 +161,7 @@ IV.2.1. Lodenn verboù nevez ouzhpennet war al lec'hienn.
 
 ## V. V4 al lec'hienn DVB
 
-V.1. Lodenn implijer:
+### V.1. Lodenn implijer:
 
 V.1.1. Enepsterioù ar verboù.
 
