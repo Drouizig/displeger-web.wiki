@@ -19,7 +19,7 @@ Kavet e vo ganeoc'h amañ follenn-stur DVB. (Posupl eo e vefe ouzhpennet arc'hwe
 1. Testenn evit lavaret e vez kempennet pe hizivaet al lec'hienn.
 1. Bouton menegiñ ar raktres.
 1. Diskouez rummad ar verb el lodenn implijer.
-1. Gellout klask ar mammennoù gant ar c'hlask araokaet.
+1. Gellout klask ar mammennoù ha titouroù all gant ar c'hlask araokaet.
 1. Diskouez ur fourmaj statistikoù eus implij an tikedennoù.
 1. Maezienn evezhiadennoù.
 1. Niveriñ ar verboù er roll disoc'hoù.
