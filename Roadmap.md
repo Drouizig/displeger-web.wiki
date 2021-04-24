@@ -2,7 +2,7 @@
 
 Kavet e vo ganeoc'h amañ follenn-stur DVB. (Posupl eo e vefe ouzhpennet arc'hweladurioù/keweriustedoù 'zo).
 
-## Kefridi war hir dermen: 
+## Kefridi war hir dermen
 
 1. Ouzhpennañ muioc'h a verboù hag a vammennoù.
 1. Evezhiadennoù ouzhpenn evit pep verb.
