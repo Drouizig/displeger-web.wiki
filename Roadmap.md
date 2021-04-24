@@ -37,12 +37,8 @@ Kavet e vo ganeoc'h amañ follenn-stur DVB. (Posupl eo e vefe ouzhpennet arc'hwe
 1. Maezienn evit enderc'hel an API/LFE.
 1. Bot evit twittañ nevezentioù DVB.
 
-***
-
 ## V3 al lec'hienn DVB
 1. Lodenn verboù nevez ouzhpennet war al lec'hienn.
-
-***
 
 ## V4 al lec'hienn DVB
 1. Enepsterioù ar verboù.
